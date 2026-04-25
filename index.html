@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deyimler ve Hikayeleri - Performans Ödevi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css"> ```
+</head>
+<body>
+    <div id="game-over-area" style="display: none; text-align: center; margin-bottom: 20px;">
+        <h2 style="color: #ff0000; font-size: 2rem; font-weight: bold;">CANIN KALMADI!</h2>
+        <p style="color: #cc3304;">Ama pes etmek yok, harika bir performans sergiledin!</p>
+    </div>
+
+    <div class="sag-ust-bilgi">
+        <div class="canli-puan">Puan: <span id="score">0</span></div>
+        <div class="deyim-sayaci"><span id="question-number">1</span> / 50. Deyim</div>
+    </div>
+
+    <div class="game-container">
+        <h1>Deyim Bilgi Yarışması</h1>
+        
+        <div class="lives-container">
+            <i class="fas fa-heart heart-icon" id="heart-1"></i>
+            <i class="fas fa-heart heart-icon" id="heart-2"></i>
+            <i class="fas fa-heart heart-icon" id="heart-3"></i>
+            <i class="fas fa-heart heart-icon" id="heart-4"></i>
+            <i class="fas fa-heart heart-icon" id="heart-5"></i>
+        </div>
+
+        <div id="quiz-area">
+            <div class="question-box">
+                <p id="deyim-metni">Yükleniyor...</p>
+            </div>
+
+            <div class="options">
+                <button class="btn" onclick="cevapKontrol(0)">Seçenek 1</button>
+                <button class="btn" onclick="cevapKontrol(1)">Seçenek 2</button>
+                <button class="btn" onclick="cevapKontrol(2)">Seçenek 3</button>
+            </div>
+        </div>
+
+        <div id="story-modal" class="modal">
+            <div class="modal-content">
+                <h2 style="color: #2e7d32;">Doğru Cevap! 🎉</h2>
+                <p id="hikaye-metni"></p> 
+                <button onclick="sonrakiSoru()" class="next-btn">Sıradaki Deyim</button>
+            </div>
+        </div>
+    </div>
+
+    <script shadow src="script.js"></script>
+</body>
+</html>
